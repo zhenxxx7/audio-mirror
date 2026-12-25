@@ -1,0 +1,6 @@
+settings.ini
+mirror.log
+*.log
+*.exe
+*.zip
+*.pdb
